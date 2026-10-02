@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋,I'm Gitansh! | Aspiring AI Engineer🤖 </h1>
+<h1 align="center">Hi 👋,I'm Gitansh! </h1>
 
 ---
 
